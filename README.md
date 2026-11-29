@@ -9,6 +9,8 @@ dell'Hokuto Shinken, mentre il Nanto Oscuro e il Gento Ryuken tornano a spadrone
 **Versione 1.0 — 27 novembre 2026.** La patch si scarica dalla pagina [Releases](../../releases)
 oppure dalla cartella [`patch`](patch).
 
+Anche su Romhacking.net: https://www.romhacking.net/translations/8229/
+
 | | | |
 |---|---|---|
 | ![Titolo](immagini/1-titolo.png) | ![Prologo](immagini/2-prologo.png) | ![Nome](immagini/3-nome.png) |
@@ -101,7 +103,8 @@ gioco, `[pausa]` è una breve pausa, `[attendi]` aspetta un tasto, `[fine]` chiu
 - Provata in emulazione (MAME e Mesen): prologo, menu, negozio, battaglia, salvataggio.
   Non è ancora stata provata su hardware originale: segnalazioni benvenute nelle [Issues](../../issues).
 - Dello stesso autore c'è anche la traduzione inglese:
-  [hokuto4-eng](https://github.com/SegataKenshiro/hokuto4-eng).
+  [hokuto4-eng](https://github.com/SegataKenshiro/hokuto4-eng)
+  (su Romhacking.net: https://www.romhacking.net/translations/8239/).
 
 ## Crediti
 
